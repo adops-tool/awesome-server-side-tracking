@@ -120,15 +120,11 @@ A curated collection of tools and technical resources for building reliable, pri
 
 ![github](image/alg_R.png) [Stape GTM Standards](https://github.com/stape-io/gtm-standards) - Documented standards and conventions for server-side GTM implementations.
 
-![github](image/alg_R.png) [Addingwell Meta Conversion API Tag](https://github.com/addingwell/meta-conversion-api-tag) - Forward server-side GTM events to Meta's Conversions API with dual pixel support.
-
 ![github](image/alg_R.png) [Addingwell TikTok Conversion API Tag](https://github.com/addingwell/tiktok-conversion-api-tag) - Send server-side GTM events to TikTok's Events API.
 
 ![github](image/alg_R.png) [Addingwell Microsoft UET CAPI Tag](https://github.com/addingwell/microsoft-uet-conversion-api-tag) - Forward server-side GTM events to Microsoft Advertising via UET and the Conversions API.
 
 ![github](image/alg_R.png) [Addingwell OpenAI Conversion API Tag](https://github.com/addingwell/openai-conversion-api-tag) - Send server-side GTM events to the OpenAI Ads Conversions API.
-
-![github](image/alg_R.png) [Addingwell Pinterest Conversion API Tag](https://github.com/addingwell/pinterest-conversion-api-tag) - Map server-side GTM events to Pinterest's Conversions API.
 
 ![github](image/alg_R.png) [Addingwell Snapchat Conversion API Tag](https://github.com/addingwell/snapchat-conversion-api-tag) - Forward server-side GTM events to Snapchat's Conversions API.
 
@@ -391,8 +387,6 @@ A curated collection of tools and technical resources for building reliable, pri
 ![web](image/alg_I.png) [Data Marketing School sGTM guide](https://data-marketing-school.com/en/blog/google-tag-manager/server-side-tagging/) - Tutorial covering server-side GTM architecture and implementation steps.
 
 ![web](image/alg_I.png) [Loves Data server-side tagging tutorial](https://www.lovesdata.com/blog/server-side-tagging/) - Introduction to moving tracking from the browser to a server container.
-
-![web](image/alg_I.png) [Simo Ahava's blog](https://www.simonahava.com/) - Technical articles on Google Tag Manager, server-side tagging, and measurement.
 
 ### Consent & Data Governance
 
